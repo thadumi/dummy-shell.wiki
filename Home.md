@@ -8,6 +8,7 @@ Welcome to the osproject wiki!
 <B>-t NAMEFILE</B> -> path to template file<BR>
 <B>-m MAXLEN</B> -> maximum limit of characters that the log file can contain<BR>
 <B>-c CODE</B> -> define the desired CODE (true or false)<BR>
+<B>-v </B> -> use for verbose mode<BR>
 
 ## extended commands:
 <B>--outfile=NAMEFILE</B> -> define the output file<BR>
@@ -15,12 +16,12 @@ Welcome to the osproject wiki!
 <B>--tmpfile=NAMEFILE</B> -> define the template file<BR>
 <B>--maxlen=MAXLEN</B> -> define the desired MAXLEN<BR>
 <B>--code=CODE</B> -> (true or false) to insert into the file the return cod of the commands executed<BR>
-
-MAXLEN is set by default to 1000
-CODE is set true by default
+<B>--verbose -> se on the verbose mode, the shell will tell you it's doing
+MAXLEN is setted  by default to 1000
+CODE is setted to true by default
 output, error and template file if not specified by the user, are set by default respectively to "outputfile.txt", "errorfile.txt" and "templatefile.txt", under $HOME/.shell-log/log
 
-User can only choose each single file at most once, but is not required to define all the desired files
+The user can only choose every single file at most once but is not required to define all the desired files
 i.e: the user may choose a different output file, but leave the default template file, also the user can use those command in the order he desires.
 
 
