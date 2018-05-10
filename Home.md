@@ -7,7 +7,7 @@ Welcome to the osproject wiki!
 <B>-e NAMEFILE</B> -> define the desired error file<BR>
 <B>-t NAMEFILE</B> -> define the desired template file<BR>
 <B>-m MAXLEN</B> -> define the desired MAXLEN<BR>
-<B>-c CODE</B> -> define the desired CODE<BR>
+<B>-c CODE</B> -> define the desired CODE (true or false)<BR>
 
 ## extended commands:
 <B>--outfile=NAMEFILE</B> -> define the output file<BR>
